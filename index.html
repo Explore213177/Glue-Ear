@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behind the Drum — A Field Guide to Glue Ear</title>
+<meta name="description" content="A field guide to glue ear (otitis media with effusion): the anatomy, the symptoms, the treatment pathway, and one family's experience of it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Behind <span class="mark">the</span> Drum</a>
+    <nav class="primary">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="what-is-glue-ear.html">What it is</a></li>
+        <li><a href="symptoms.html">Symptoms</a></li>
+        <li><a href="diagnosis-and-treatment.html">Diagnosis &amp; treatment</a></li>
+        <li><a href="my-story.html">My story</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Otitis media with effusion</span>
+      <h1>The world, muffled.</h1>
+      <p class="lede">Glue ear is thick, sticky fluid trapped behind the eardrum. It's one of the most common reasons children see an ENT specialist — and one of the most commonly missed, because it usually doesn't hurt. It just turns the volume down.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="what-is-glue-ear.html">Start with the anatomy</a>
+        <a class="btn ghost" href="my-story.html">Read the personal side</a>
+      </div>
+    </div>
+    <figure class="wave-fig">
+      <svg viewBox="0 0 600 240" role="img" aria-labelledby="wavetitle wavedesc">
+        <title id="wavetitle">Diagram: sound waves becoming muffled behind the eardrum</title>
+        <desc id="wavedesc">Clear, high-amplitude sound waves on the left become flattened and blurred on the right, representing the effect of fluid trapped behind the eardrum.</desc>
+        <defs>
+          <filter id="muffle" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="0" result="blur">
+              <animate attributeName="stdDeviation" values="0;1.6;0.8;1.6" dur="6s" repeatCount="indefinite"/>
+            </feGaussianBlur>
+          </filter>
+          <linearGradient id="fluidWash" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#EAD3A4" stop-opacity="0"/>
+            <stop offset="1" stop-color="#EAD3A4" stop-opacity="0.55"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="300" y="0" width="300" height="240" fill="url(#fluidWash)"/>
+
+        <!-- eardrum line -->
+        <line x1="300" y1="10" x2="300" y2="230" stroke="#9FB0A9" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <text x="300" y="20" text-anchor="middle" class="mono" font-size="11" fill="#4F7078">eardrum</text>
+
+        <!-- clear waves, left -->
+        <g stroke="#1C2B33" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <path d="M10,70 Q47,20 85,70 T160,70 T235,70 T295,70"/>
+          <path d="M10,120 Q47,80 85,120 T160,120 T235,120 T295,120" stroke-width="2" opacity="0.7"/>
+          <path d="M10,170 Q47,140 85,170 T160,170 T235,170 T295,170" stroke-width="1.5" opacity="0.5"/>
+        </g>
+
+        <!-- muffled waves, right: lower amplitude + blur -->
+        <g stroke="#3C505A" stroke-width="2.5" fill="none" stroke-linecap="round" filter="url(#muffle)">
+          <path d="M305,90 Q330,72 355,90 T405,90 T455,90 T595,90"/>
+          <path d="M305,120 Q330,108 355,120 T405,120 T455,120 T595,120" stroke-width="2" opacity="0.6"/>
+          <path d="M305,150 Q330,140 355,150 T405,150 T455,150 T595,150" stroke-width="1.5" opacity="0.4"/>
+        </g>
+
+        <text x="150" y="225" text-anchor="middle" class="mono" font-size="11" fill="#4F7078">open air</text>
+        <text x="450" y="225" text-anchor="middle" class="mono" font-size="11" fill="#4F7078">fluid-filled middle ear</text>
+      </svg>
+      <figcaption>Fig. 1 — Sound loses definition passing through a fluid-filled middle ear. Hearing loss from glue ear is usually mild, but it's the mildness that makes it easy to miss.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat">
+        <span class="num mono">~50%</span>
+        <span class="cap">of cases with hearing loss resolve on their own within 3 months, without any treatment.</span>
+      </div>
+      <div class="stat">
+        <span class="num mono">95%</span>
+        <span class="cap">of cases are clear within a year, per NHS pathway guidance for children.</span>
+      </div>
+      <div class="stat">
+        <span class="num mono">#1</span>
+        <span class="cap">Glue ear is the single most common cause of hearing impairment in childhood.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block tint">
+  <div class="wrap">
+    <span class="eyebrow">Why "glue"</span>
+    <h2>It's not an infection. It's a drainage problem.</h2>
+    <div class="cols-2">
+      <p>Behind every eardrum sits a small, air-filled chamber that's supposed to stay ventilated by the Eustachian tube — a narrow channel running down to the back of the throat. When that tube can't do its job, the middle ear stops draining properly and the lining starts producing fluid instead of air. In children, the tube is shorter, floppier, and more horizontal than in adults, which is a big part of why glue ear is mostly a childhood condition.</p>
+      <p>The fluid itself can be thin and watery or thick and mucus-like — the "glue" that gives the condition its name. Either way, it dampens the eardrum's ability to vibrate, so sound arrives quieter and less distinct rather than being blocked outright. Most children with glue ear don't act sick, and it's usually painless, which is exactly why it can go unnoticed for months.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <span class="eyebrow">Find your way in</span>
+    <h2>Read it as a clinician, or read it as a parent.</h2>
+    <div class="cardgrid">
+      <a class="card" href="what-is-glue-ear.html">
+        <span class="eyebrow">01 · The condition</span>
+        <h3>What is glue ear?</h3>
+        <p>Anatomy, causes, and why children are so much more affected than adults.</p>
+      </a>
+      <a class="card" href="symptoms.html">
+        <span class="eyebrow">02 · Recognising it</span>
+        <h3>Symptoms &amp; warning signs</h3>
+        <p>What to actually watch for — especially in a child too young to describe it.</p>
+      </a>
+      <a class="card" href="diagnosis-and-treatment.html">
+        <span class="eyebrow">03 · The pathway</span>
+        <h3>Diagnosis &amp; treatment</h3>
+        <p>From watchful waiting to grommets — what happens, and in what order.</p>
+      </a>
+      <a class="card" href="my-story.html">
+        <span class="eyebrow">04 · Lived experience</span>
+        <h3>My story</h3>
+        <p>What the textbook doesn't tell you about living with it day to day.</p>
+      </a>
+      <a class="card" href="resources.html">
+        <span class="eyebrow">05 · Going further</span>
+        <h3>Resources &amp; references</h3>
+        <p>Support organisations, further reading, and the sources behind this site.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">This site is an independent, informational project. It is not medical advice and shouldn't replace a consultation with an audiologist, GP, or ENT specialist. If you're worried about a child's hearing or speech development, get it checked — most cases are straightforward, and early checks are what keep it that way.</p>
+    <div class="refs">
+      <span class="eyebrow">Built with</span>
+      <p>HTML, CSS &amp; a little JS — <a href="resources.html">see full references</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
